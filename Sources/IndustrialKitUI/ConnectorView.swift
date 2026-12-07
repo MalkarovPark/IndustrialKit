@@ -559,31 +559,28 @@ private struct ExternalConnectorView: View
                         //.textFieldStyle(.plain)
                         .frame(width: 128, height: 30)
                         
-                        if !is_custom_socket
+                        Button
                         {
-                            Button
-                            {
-                                #if os(macOS)
-                                NSPasteboard.general.clearContents()
-                                NSPasteboard.general.setString(external_connector.socket_name, forType: .string)
-                                #else
-                                UIPasteboard.general.string = external_connector.socket_name
-                                #endif
-                                //print(external_connector.socket_name)
-                                
-                                did_copy = true
-                                DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { did_copy = false }
-                            }
-                            label:
-                            {
-                                Image(systemName: did_copy ? "checkmark" : "rectangle.portrait.on.rectangle.portrait")
-                                    .frame(width: 20, height: 20)
-                                    .contentTransition(.symbolEffect(.replace.offUp.byLayer))
-                            }
-                            .help("Copy socket name to clipboard")
-                            .frame(width: 30, height: 30)
-                            .buttonStyle(.bordered)
+                            #if os(macOS)
+                            NSPasteboard.general.clearContents()
+                            NSPasteboard.general.setString(external_connector.socket_name, forType: .string)
+                            #else
+                            UIPasteboard.general.string = external_connector.socket_name
+                            #endif
+                            //print(external_connector.socket_name)
+                            
+                            did_copy = true
+                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { did_copy = false }
                         }
+                        label:
+                        {
+                            Image(systemName: did_copy ? "checkmark" : "rectangle.portrait.on.rectangle.portrait")
+                                .frame(width: 20, height: 20)
+                                .contentTransition(.symbolEffect(.replace.offUp.byLayer))
+                        }
+                        .help("Copy socket name to clipboard")
+                        .frame(width: 30, height: 30)
+                        .buttonStyle(.bordered)
                     }
                     
                     /*Divider()
