@@ -13,14 +13,20 @@ public struct PositionView: View
     @Binding public var position: (x: Float, y: Float, z: Float,
                                    r: Float, p: Float, w: Float)
     
-    private var with_steppers: Bool = false
-    private var with_spacer: Bool = false
+    private var with_steppers = false
+    private var with_spacer = false
+    
+    private var location_label: String
+    private var rotation_label: String
     
     public init(
         position: Binding<(x: Float, y: Float, z: Float,
                            r: Float, p: Float, w: Float)>,
         with_steppers: Bool = false,
-        with_spacer: Bool = false
+        with_spacer: Bool = false,
+        
+        location_label: String = "Location (mm)",
+        rotation_label: String = "Rotation (º)"
     )
     {
         self._position = position
@@ -30,6 +36,9 @@ public struct PositionView: View
         
         self.with_location = true
         self.with_rotation = true
+        
+        self.location_label = location_label
+        self.rotation_label = rotation_label
     }
     
     private var with_location = false
@@ -38,7 +47,10 @@ public struct PositionView: View
     public init(
         location: Binding<(x: Float, y: Float, z: Float)>,
         with_steppers: Bool = false,
-        with_spacer: Bool = false
+        with_spacer: Bool = false,
+        
+        location_label: String = "Location (mm)",
+        rotation_label: String = "Rotation (º)"
     )
     {
         self._position = Binding(
@@ -62,13 +74,19 @@ public struct PositionView: View
         self.with_steppers = with_steppers
         self.with_spacer = with_spacer
         
+        self.location_label = location_label
+        self.rotation_label = rotation_label
+        
         self.with_location = true
     }
     
     public init(
         rotation: Binding<(r: Float, p: Float, w: Float)>,
         with_steppers: Bool = false,
-        with_spacer: Bool = false
+        with_spacer: Bool = false,
+        
+        location_label: String = "Location (mm)",
+        rotation_label: String = "Rotation (º)"
     )
     {
         self._position = Binding(
@@ -92,6 +110,9 @@ public struct PositionView: View
         self.with_steppers = with_steppers
         self.with_spacer = with_spacer
         
+        self.location_label = location_label
+        self.rotation_label = rotation_label
+        
         self.with_rotation = true
     }
     
@@ -113,8 +134,18 @@ public struct PositionView: View
                     {
                         HStack
                         {
-                            Text(group.rawValue)
-                                .fontWeight(.light)
+                            //Text(group.rawValue)
+                                //.fontWeight(.light)
+                            Text(
+                                {
+                                    switch group
+                                    {
+                                    case .location: location_label
+                                    case .rotation: rotation_label
+                                    }
+                                }()
+                            )
+                            .fontWeight(.light)
                             Spacer()
                         }
                         

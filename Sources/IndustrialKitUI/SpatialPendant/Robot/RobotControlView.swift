@@ -451,13 +451,13 @@ private struct PositionItemView: View
             }
             .popover(
                 isPresented: $position_item_view_presented,
-                /*arrowEdge: {
-                    #if os(macOS)
-                    .bottom
+                arrowEdge: {
+                    #if os(macOS) || os(visionOS)
+                    .trailing
                     #else
-                    .top
+                    .none
                     #endif
-                }()*/
+                }()
             )
             {
                 #if os(macOS)
@@ -671,7 +671,7 @@ private struct PositionPointView: View
                         }
                 )
                 
-                PositionView(location: spline_point_bidnding, with_steppers: true)
+                PositionView(location: spline_point_bidnding, with_steppers: true, location_label: "Pivot Position (mm)")
             }
             
             Divider()
