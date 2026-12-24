@@ -83,7 +83,7 @@ open class ChangerModule: IndustrialModule
         name: String = String(),
         description: String = String(),
         
-        changer_function_code: String
+        changer_function_code: String = String() //?
     )
     {
         super.init(name: name, description: description)
