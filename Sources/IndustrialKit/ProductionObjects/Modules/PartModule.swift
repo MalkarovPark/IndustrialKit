@@ -33,12 +33,16 @@ open class PartModule: IndustrialModule
     /// - Parameters:
     ///   - new_name: A module identifier.
     ///   - description: A textual description of the module.
-    public override init(
+    public init(
         new_name: String,
-        description: String = String()
+        description: String = String(),
+        
+        entity_file_name: String
     )
     {
         super.init(new_name: new_name, description: description)
+        
+        self.entity_file_name = entity_file_name
     }
     
     // MARK: Module init functions for in-app mounting

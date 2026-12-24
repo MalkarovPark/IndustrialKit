@@ -32,12 +32,26 @@ open class ToolModule: IndustrialModule
     /// - Parameters:
     ///   - new_name: A module identifier.
     ///   - description: A textual description of the module.
-    public override init(
+    public init(
         new_name: String,
-        description: String = String()
+        description: String = String(),
+        
+        entity_file_name: String,
+        
+        model_controller_code: String = String(),
+        device_connector_code: String = String()//,
+        
+        //translator_code: String = String()
     )
     {
         super.init(new_name: new_name, description: description)
+        
+        self.entity_file_name = entity_file_name
+        
+        self.model_controller_code = model_controller_code
+        self.connector_code = connector_code
+        
+        //self.translator_code = translator_code
     }
     
     // MARK: Module init functions for in-app mounting

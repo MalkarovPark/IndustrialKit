@@ -27,7 +27,7 @@ open class ChangerModule: IndustrialModule
 {
     // MARK: - MARK: - Initialization
     // MARK: Module init functions for design
-    /// Creates a changer module using a default JavaScript-based transformation.
+    /*/// Creates a changer module using a default JavaScript-based transformation.
     ///
     /// - Parameters:
     ///   - name: A module identifier.
@@ -42,7 +42,7 @@ open class ChangerModule: IndustrialModule
         self.change = js_change
     }
     
-    /*public override init(
+    public override init(
         new_name: String = String(),
         description: String = String()
     )
@@ -50,7 +50,8 @@ open class ChangerModule: IndustrialModule
         super.init(new_name: new_name, description: description)
     }*/
     
-    // MARK: Module init functions for in-app mounting
+    // MARK: Module init functions
+    // Design mounting and in-app mounting
     /// Creates a changer module with a native Swift transformation function.
     ///
     /// - Parameters:
@@ -69,6 +70,7 @@ open class ChangerModule: IndustrialModule
         self.change = changer_function
     }
     
+    // In-app mounting
     /// Creates a changer module using JavaScript transformation code.
     ///
     /// The provided code is executed at runtime to transform register values.
@@ -90,6 +92,7 @@ open class ChangerModule: IndustrialModule
         self.changer_function_code = changer_function_code
     }
     
+    // In-app mounting
     /// Creates a changer module from an external package.
     ///
     /// The module uses JavaScript-based transformation by default.
