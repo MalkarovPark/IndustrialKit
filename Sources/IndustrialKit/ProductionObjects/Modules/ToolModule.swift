@@ -39,7 +39,7 @@ open class ToolModule: IndustrialModule
         entity_file_name: String,
         
         model_controller_code: String = String(),
-        device_connector_code: String = String()//,
+        connector_code: String = String()//,
         
         //translator_code: String = String()
     )
