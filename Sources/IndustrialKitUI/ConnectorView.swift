@@ -574,7 +574,7 @@ private struct ExternalConnectorView: View
                         }
                         label:
                         {
-                            Image(systemName: did_copy ? "checkmark" : "rectangle.portrait.on.rectangle.portrait")
+                            Image(systemName: did_copy ? "checkmark" : "document.on.document")
                                 .frame(width: 20, height: 20)
                                 .contentTransition(.symbolEffect(.replace.offUp.byLayer))
                         }
