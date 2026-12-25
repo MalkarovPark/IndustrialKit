@@ -16,8 +16,8 @@ public struct PositionView: View
     private var with_steppers = false
     private var with_spacer = false
     
-    private var location_label: String
-    private var rotation_label: String
+    private var location_label: String?
+    private var rotation_label: String?
     
     public init(
         position: Binding<(x: Float, y: Float, z: Float,
@@ -25,8 +25,8 @@ public struct PositionView: View
         with_steppers: Bool = false,
         with_spacer: Bool = false,
         
-        location_label: String = "Location (mm)",
-        rotation_label: String = "Rotation (º)"
+        location_label: String? = "Location (mm)",
+        rotation_label: String? = "Rotation (º)"
     )
     {
         self._position = position
@@ -49,8 +49,8 @@ public struct PositionView: View
         with_steppers: Bool = false,
         with_spacer: Bool = false,
         
-        location_label: String = "Location (mm)",
-        rotation_label: String = "Rotation (º)"
+        location_label: String? = "Location (mm)",
+        rotation_label: String? = "Rotation (º)"
     )
     {
         self._position = Binding(
@@ -85,8 +85,8 @@ public struct PositionView: View
         with_steppers: Bool = false,
         with_spacer: Bool = false,
         
-        location_label: String = "Location (mm)",
-        rotation_label: String = "Rotation (º)"
+        location_label: String? = "Location (mm)",
+        rotation_label: String? = "Rotation (º)"
     )
     {
         self._position = Binding(
@@ -136,7 +136,7 @@ public struct PositionView: View
                         {
                             //Text(group.rawValue)
                                 //.fontWeight(.light)
-                            Text(
+                            /*Text(
                                 {
                                     switch group
                                     {
@@ -146,7 +146,26 @@ public struct PositionView: View
                                 }()
                             )
                             .fontWeight(.light)
-                            Spacer()
+                            Spacer()*/
+                            
+                            switch group
+                            {
+                            case .location:
+                                if let location_label
+                                {
+                                    Text(location_label)
+                                        .fontWeight(.light)
+                                    Spacer()
+                                }
+                            case .rotation:
+                                if let rotation_label
+                                {
+                                    Text(rotation_label)
+                                        .fontWeight(.light)
+                                }
+                                
+                                Spacer()
+                            }
                         }
                         
                         HStack(spacing: 12)
@@ -319,7 +338,7 @@ struct PositionView_Previews: PreviewProvider
             {
                 HStack(spacing: 16)
                 {
-                    PositionView(position: $position, with_steppers: true)
+                    PositionView(position: $position, with_steppers: true)//, location_label: nil, rotation_label: nil)
                 }
                 .modifier(PreviewBorder())
                 
