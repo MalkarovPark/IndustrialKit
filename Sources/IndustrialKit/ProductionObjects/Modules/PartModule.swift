@@ -33,6 +33,7 @@ open class PartModule: IndustrialModule
     /// - Parameters:
     ///   - new_name: A module identifier.
     ///   - description: A textual description of the module.
+    ///   - entity_file_name: A file name of the USDZ entity used during module design.
     public init(
         new_name: String,
         description: String = String(),

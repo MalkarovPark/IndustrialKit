@@ -1,4 +1,4 @@
-![IndustrialKit](https://github.com/user-attachments/assets/4205ac52-86fc-4202-83d9-387476cb6eed)
+![IndustrialKit](https://github.com/user-attachments/assets/b587d7c6-4eba-4f17-8cf2-01c1c10b0197)
 
 # IndustrialKit
 

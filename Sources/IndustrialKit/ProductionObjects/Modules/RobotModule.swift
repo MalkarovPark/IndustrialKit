@@ -34,6 +34,9 @@ open class RobotModule: IndustrialModule
     /// - Parameters:
     ///   - new_name: A module identifier.
     ///   - description: A textual description of the module.
+    ///   - entity_file_name: A file name of the USDZ entity used during module design.
+    ///   - model_controller_code: A source code string defining model controller logic.
+    ///   - connector_code: A source code string defining connector logic.
     public init(
         new_name: String,
         description: String = String(),
