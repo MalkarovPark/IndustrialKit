@@ -399,10 +399,10 @@ struct SpatialPendant_Previews: PreviewProvider
                             get: { !is_vertical },
                             set: { new_value in is_vertical = !new_value }
                         ),
-                        spacing: is_vertical ? 40 : 20
+                        spacing: is_vertical ? 60 : 20 //40 : 20
                     )
                     {
-                        WorkspaceControlView(workspace: workspace, is_vertical: $is_vertical)
+                        WorkspaceControlView(workspace: workspace, shows_program_indices: true, is_vertical: $is_vertical)
                             .padding(8)
                             //.frame(minHeight: is_vertical ? stack_height : nil)
                             .background(
@@ -416,7 +416,7 @@ struct SpatialPendant_Previews: PreviewProvider
                                 }
                             )
                         
-                        RobotControlView(robot: workspace.robot(named: "6DOF Robot"), is_vertical: $is_vertical)
+                        RobotControlView(robot: workspace.robot(named: "6DOF Robot"), shows_program_indices: true, is_vertical: $is_vertical)
                             .padding(8)
                             //.frame(minHeight: is_vertical ? stack_height : nil)
                             .background(
@@ -430,7 +430,7 @@ struct SpatialPendant_Previews: PreviewProvider
                                 }
                             )
                         
-                        ToolControlView(tool: workspace.tool(named: "Gripper"), is_vertical: $is_vertical)
+                        ToolControlView(tool: workspace.tool(named: "Gripper"), shows_program_indices: true, is_vertical: $is_vertical)
                             .padding(8)
                             //.frame(minHeight: is_vertical ? stack_height : nil)
                             .background(

@@ -572,7 +572,7 @@ struct RegistersSelectors_PreviewsContainer: PreviewProvider
             RegistersView_Previews(registers: $registers)
             RegistersSelectors_Previews(index: $index, indices: $indices)
             RegistersDataPreview()
-            RegistersDataPreviewAlt()
+            //RegistersDataPreviewAlt()
         }
     }
     
@@ -679,7 +679,7 @@ struct RegistersSelectors_PreviewsContainer: PreviewProvider
         }
     }
     
-    struct RegistersDataPreviewAlt: View
+    /*struct RegistersDataPreviewAlt: View
     {
         @State private var is_presented: Bool = false
         
@@ -687,7 +687,7 @@ struct RegistersSelectors_PreviewsContainer: PreviewProvider
         {
             ZStack
             {
-                Button("RegisersData")
+                Button("Regisers Data")
                 {
                     is_presented = true
                 }
@@ -699,5 +699,5 @@ struct RegistersSelectors_PreviewsContainer: PreviewProvider
                 .padding()
             }
         }
-    }
+    }*/
 }

@@ -185,7 +185,7 @@ A universal pendant for `Workspace` and its constituent **means of production** 
 `SpatialPendant` represents a **unified control interface of labor**, in which the content dynamically adapts depending on the selected production object. It acts as a synthesis of multiple device-specific pendants into a single adaptive interface.
 
 <p align="center">
-  <img width="316" height="580" alt="Spatial Pendant" src="https://github.com/user-attachments/assets/0d90f6bf-3839-4c5a-a99a-91cef311db88" />
+  <img width="895" height="656" alt="Spatial Pendant Views" src="https://github.com/user-attachments/assets/ed641748-c944-4b4f-9a21-3eb76085b49b" />
 </p>
 
 The state of the pendant is determined by the `Workspace` property:
@@ -206,7 +206,7 @@ Manual performing of a **means of production** is carried out using controls tha
 It is implemented as a virtual **ClickWheel**, enabling intuitive manual guiding of a manipulator in space.
 
 <p align="center">
-  <img width="208" height="312" alt="Position Control" src="https://github.com/user-attachments/assets/0fa41d01-3a6e-4d1a-bc42-870c3722d125" />
+  <img width="300" height="280" alt="Position Control" src="https://github.com/user-attachments/assets/532acad3-25b9-45ef-9b70-03aca15c1726" />
 </p>
 
 For fine adjustment, use `PositionView`, which can also be applied independently to edit arbitrary positions.
@@ -226,7 +226,7 @@ In expanded form, the control provides:
 * Detailed description (if available)
 
 <p align="center">
-  <img width="408" height="184" alt="Operation Control" src="https://github.com/user-attachments/assets/69f9751f-f19c-4b11-9b55-224d034edb85" />
+  <img width="300" height="280" alt="OperationControl" src="https://github.com/user-attachments/assets/6405b220-5e71-4345-8f0c-9f71448a1648" />
 </p>
 
 ### ElementControl <a name="element-control"></a>
@@ -238,7 +238,7 @@ In expanded form, it allows flexible configuration of element parameters. During
 A completed element can be tested by triggering performing at the `Workspace` level.
 
 <p align="center">
-  <img width="404" height="456" alt="Element Control" src="https://github.com/user-attachments/assets/40d61417-c2c1-4b1f-9c89-074d8571baad" />
+  <img width="300" height="280" alt="ElementControl" src="https://github.com/user-attachments/assets/3887f108-adde-4da1-afff-9e40f20dd2ec" />
 </p>
 
 ### Pendant Views <a name="pendant-views"></a>
@@ -251,9 +251,9 @@ Program formation is achieved through a process analogous to **teaching**: a con
 
 These assembled views, placed within a `FloatingView`, form a complete pendant that can be attached to a specific means of production. They collectively define the dynamic content of the `SpatialPendant`.
 
-<p align="center">
+<!-- <p align="center">
   <img width="2784" height="1778" alt="Spatial Pendant Compose" src="https://github.com/user-attachments/assets/a350e8f8-653a-4b71-9770-e9e458c2297e" />
-</p>
+</p> -->
 
 ### Registers <a name="registers"></a>
 
@@ -266,13 +266,13 @@ This view enables:
 * Adjusting the number of registers
 
 <p align="center">
-  <img width="532" height="592" alt="Registers Data View" src="https://github.com/user-attachments/assets/0e1a285e-b0d5-4b29-b7ac-5f0ec71b048c" />
+  <img width="532" height="592" alt="Registers Data View" src="https://github.com/user-attachments/assets/63371874-1d7c-47af-9372-9277847c5c19" />
 </p>
 
 Manual selection of registers for IMA program elements is provided by `RegistersSelector`.
 
 <p align="center">
-  <img width="320" height="416" alt="Registers" src="https://github.com/user-attachments/assets/8b92ed81-3ee1-4fe7-91db-80ee2e62d3b0" />
+  <img width="380" height="470" alt="Registers Selector" src="https://github.com/user-attachments/assets/39ade08b-e168-44aa-aafb-3b8ead962677" />
 </p>
 
 ### Output Views <a name="output-views"></a>
@@ -282,7 +282,7 @@ For visual representation of **state data** of a robotic device — including ch
 `DeviceOutputView` consolidates these data representations into a single interface and provides UI controls for managing and configuring statistical data collection parameters, including synchronization interval and scope type.
 
 <p align="center">
-  <img width="592" height="592" alt="Output Views" src="https://github.com/user-attachments/assets/b772287e-4bef-47be-8f6c-1dbb1fd1f9cb" />
+  <img width="592" height="592" alt="Output Views" src="https://github.com/user-attachments/assets/a83475af-d9e0-4603-970c-2ae74f2e31a2" />
 </p>
 
 This view is available for devices conforming to the `StateOutputCapable` protocol — out of the box, these are `Robot` and `Tool`.
