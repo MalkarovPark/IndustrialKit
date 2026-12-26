@@ -53,14 +53,16 @@ The primary IndustrialKit framework codebase supports macOS, iOS/iPadOS, visionO
 
 IndustrialKit can be installed via SPM. Create a new Xcode project and navigate to `File > Add Package Dependences`. Enter the url `https://github.com/MalkarovPark/IndustrialKit` and select the `main` branch. Next, select targeted project and tap `Add Package`.
 
-<img width="1264" height="784" alt="Add Package" src="https://github.com/user-attachments/assets/231421b5-4d82-4d24-8488-f18f52bcc33b" />
+<p align="center">
+   <img width="1264" height="784" alt="Add Package" src="https://github.com/user-attachments/assets/ef076cb7-dad9-4dd6-b406-7c42cdab4bcc" />
+</p>
 
 ### [Robotic Complex Workspace App](https://github.com/MalkarovPark/Robotic-Complex-Workspace) <a name="rcworkspace-app"></a>
 
 This sample demonstrates a fully assembled, document-based IndustrialKit app. Each document represents a preset description of a robotic complex. The app enables you to design and simulate the complex, as well as program and control the robotic devices within it.
 
 <p align="center">
-   <img width="1012" height="792" alt="rcworkspace_app" src="https://github.com/user-attachments/assets/639aa364-eb64-4857-831a-228c896a8cbd" />
+   <img width="1012" height="792" alt="Robotic Complex Workspace" src="https://github.com/user-attachments/assets/c97add1f-4fd5-4326-9161-0419c57849ec" />
 </p>
 
 ### [Industrial Builder App](https://github.com/MalkarovPark/Industrial-Builder) <a name="ib-app"></a>
@@ -68,7 +70,7 @@ This sample demonstrates a fully assembled, document-based IndustrialKit app. Ea
 This document-based app provides tools for preparing and deploying production according to user requirements and the underlying technological basis. Each document represents a Standard Template Construct (STC), whose processing enables the implementation of production for a specific product.
 
 <p align="center">
-   <img width="972" height="710" alt="macOS_shoot_window" src="https://github.com/user-attachments/assets/1a18d0f7-62e8-4803-b11a-7e377f55c36c" />
+   <img width="1012" height="696" alt="Industiral Builder" src="https://github.com/user-attachments/assets/010f949d-bd3a-4651-8a3c-534dcb0b6533" />
 </p>
 
 # IndustrialKit
