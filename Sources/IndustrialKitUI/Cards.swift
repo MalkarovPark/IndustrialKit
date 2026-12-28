@@ -1060,6 +1060,7 @@ let register_card_font_size: CGFloat = 32
     .padding(16)
     .glassEffect(.regular, in: .rect(cornerRadius: 32, style: .continuous))
     #endif
+    //.padding(60)
 }
 
 #Preview

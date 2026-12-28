@@ -306,7 +306,7 @@ Representation of **means of production** and other objects is not limited to `E
 Objects may also be expressed through a system of **cards**, reflecting their role within the production structure.
 
 <p align="center">
-  <img width="1008" height="240" alt="Cards" src="https://github.com/user-attachments/assets/82e83d28-acfc-4cee-8caa-8c206df6dd5c" />
+  <img width="1008" height="240" alt="Cards" src="https://github.com/user-attachments/assets/6451d20c-2e42-43ad-a6a4-59359473f4b4" />
 </p>
 
 ### BoxCard <a name="box-card"></a>
