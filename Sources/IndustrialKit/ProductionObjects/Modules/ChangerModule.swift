@@ -70,7 +70,7 @@ open class ChangerModule: IndustrialModule
         self.change = changer_function
     }
     
-    // In-app mounting
+    /*// In-app mounting
     /// Creates a changer module using JavaScript transformation code.
     ///
     /// The provided code is executed at runtime to transform register values.
@@ -90,7 +90,7 @@ open class ChangerModule: IndustrialModule
         
         self.change = js_change
         self.changer_function_code = changer_function_code
-    }
+    }*/
     
     // In-app mounting
     /// Creates a changer module from an external package.
@@ -103,6 +103,13 @@ open class ChangerModule: IndustrialModule
         super.init(external_name: external_name)
         
         self.change = js_change
+        if let module_info = get_external_module_info()
+        {
+            //external_module_info = module_info // Reserved
+            
+            changer_function_code = module_info.changer_function_code
+            //components_import(from: module_info)
+        }
     }
     
     /// A file extension representing the changer module package format.
@@ -187,7 +194,7 @@ open class ChangerModule: IndustrialModule
         registers = new_values.map { Float($0) }
     }
     
-    // MARK: - Import functions
+    // MARK: - Import Functions
     open override var package_url: URL
     {
         do
@@ -210,6 +217,30 @@ open class ChangerModule: IndustrialModule
         }
         
         return URL(filePath: "")
+    }
+    
+    /*/// A reference to imported external module information.
+    ///
+    /// Stores decoded metadata for reuse and inspection.
+    public var external_module_info: ChangerModule?*/
+    
+    private func get_external_module_info() -> ChangerModule?
+    {
+        do
+        {
+            let info_url = package_url.appendingPathComponent("/Info")
+            
+            if FileManager.default.fileExists(atPath: info_url.path)
+            {
+                return try JSONDecoder().decode(ChangerModule.self, from: try Data(contentsOf: info_url))
+            }
+        }
+        catch
+        {
+            //print(error.localizedDescription)
+        }
+        
+        return nil
     }
     
     // MARK: - File Data
