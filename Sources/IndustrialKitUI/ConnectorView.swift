@@ -582,54 +582,6 @@ private struct ExternalConnectorView: View
                         .frame(width: 30, height: 30)
                         .buttonStyle(.bordered)
                     }
-                    
-                    /*Divider()
-                    
-                    VStack(spacing: 8)
-                    {
-                        HStack
-                        {
-                            Text("Enable Sharing")
-                            
-                            Spacer(minLength: 32)
-                            
-                            Toggle(isOn: Binding(
-                                get: { sharing_enabled },
-                                set:
-                                    { new_value in
-                                        sharing_enabled = new_value
-                                        //on_update()
-                                    }
-                            ))
-                            {
-                                Text("Bool")
-                            }
-                            .toggleStyle(.switch)
-                            #if os(iOS) || os(visionOS)
-                            .tint(.accentColor)
-                            #endif
-                            .labelsHidden()
-                        }
-                        
-                        HStack
-                        {
-                            Text("Address")
-                            
-                            TextField(
-                                "0.0.0.0",
-                                text: Binding(
-                                    get: { sharing_address },
-                                    set:
-                                        { new_value in
-                                            sharing_address = new_value
-                                            //on_update()
-                                        }
-                                )
-                            )
-                            .textFieldStyle(.plain)
-                        }
-                        .disabled(!sharing_enabled)
-                    }*/
                 }
                 .padding()
             }
