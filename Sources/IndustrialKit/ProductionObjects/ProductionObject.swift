@@ -29,9 +29,9 @@ import RealityKit
 /// You can subclass ``ProductionObject`` to define custom types of
 /// production resources and extend system functionality.
 /// 
-@MainActor open class ProductionObject: ObservableObject, @preconcurrency Identifiable, @preconcurrency Equatable, @preconcurrency Hashable
+@MainActor open class ProductionObject: ObservableObject, Identifiable, Equatable, Hashable //@MainActor open class ProductionObject: ObservableObject, @preconcurrency Identifiable, @preconcurrency Equatable, @preconcurrency Hashable
 {
-    public static func == (lhs: ProductionObject, rhs: ProductionObject) -> Bool // Identity condition by names & types
+    /*public static func == (lhs: ProductionObject, rhs: ProductionObject) -> Bool // Identity condition by names & types
     {
         return lhs.name == rhs.name && type(of: lhs) == type(of: rhs)
     }
@@ -41,7 +41,18 @@ import RealityKit
         hasher.combine(name)
     }
     
-    public var id = UUID()
+    public var id = UUID()*/
+    nonisolated public static func == (lhs: ProductionObject, rhs: ProductionObject) -> Bool
+    {
+        lhs === rhs
+    }
+    
+    nonisolated public func hash(into hasher: inout Hasher)
+    {
+        hasher.combine(ObjectIdentifier(self))
+    }
+    
+    nonisolated public let id = UUID()
     
     /// The name of the object in the workspace.
     ///
