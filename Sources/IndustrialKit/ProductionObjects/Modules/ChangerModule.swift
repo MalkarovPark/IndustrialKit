@@ -70,7 +70,7 @@ open class ChangerModule: IndustrialModule
         self.change = changer_function
     }
     
-    /*// In-app mounting
+    // In-app mounting
     /// Creates a changer module using JavaScript transformation code.
     ///
     /// The provided code is executed at runtime to transform register values.
@@ -90,7 +90,7 @@ open class ChangerModule: IndustrialModule
         
         self.change = js_change
         self.changer_function_code = changer_function_code
-    }*/
+    }
     
     // In-app mounting
     /// Creates a changer module from an external package.
